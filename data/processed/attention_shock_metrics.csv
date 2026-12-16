@@ -1,0 +1,6 @@
+event_id,article,category,shock_date,peak_date,baseline_daily_views,peak_daily_views,surge_multiple_x,peak_z_score,attention_half_life_days,day30_persistence_ratio
+CHATGPT,ChatGPT,AI_Shock,2022-11-30,2022-12-13,70327.3,123453,1.8,1.66,2,2.37
+CROWDSTRIKE,CrowdStrike,Cyber_Outage,2024-07-19,2024-07-19,734.9,901667,1226.9,5132.82,1,1.39
+DEEPSEEK,DeepSeek,AI_Shock,2025-01-27,2025-01-28,12208.5,860907,70.5,37.06,2,1.17
+OPENAI,OpenAI,AI_Governance,2023-11-17,2023-11-20,9201.7,141430,15.4,66.54,3,1.03
+SVB_BANK,Silicon_Valley_Bank,Financial_Shock,2023-03-10,2023-03-11,626.1,319625,510.5,147.64,3,4.16

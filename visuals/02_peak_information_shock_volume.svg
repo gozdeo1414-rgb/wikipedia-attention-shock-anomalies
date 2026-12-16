@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="45" y="45" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#111827">Peak Information Shock Volume: Cyber &amp; AI Disruptions Top 850k Views/Day</text>
+<text x="45" y="70" font-family="Arial, sans-serif" font-size="13.5" fill="#4b5563">Single-day peak English Wikipedia pageviews and surge multiple relative to pre-shock baseline</text>
+<text x="228" y="135" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">CrowdStrike Outage (Jul 2024)</text>
+<rect x="240" y="115" width="417.6" height="28" rx="4" fill="#dc2626"/>
+<text x="667.6" y="134" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626">901,667 (1227x | Half-life: 1d)</text>
+<text x="228" y="183" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">DeepSeek R1 Shock (Jan 2025)</text>
+<rect x="240" y="163" width="398.7" height="28" rx="4" fill="#1d4ed8"/>
+<text x="648.7" y="182" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">860,907 (70x | Half-life: 2d)</text>
+<text x="228" y="231" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Silicon Valley Bank (Mar 2023)</text>
+<rect x="240" y="211" width="148.0" height="28" rx="4" fill="#d97706"/>
+<text x="398.0" y="230" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#d97706">319,625 (510x | Half-life: 3d)</text>
+<text x="228" y="279" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">OpenAI Board Crisis (Nov 2023)</text>
+<rect x="240" y="259" width="65.5" height="28" rx="4" fill="#7c3aed"/>
+<text x="315.5" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed">141,430 (15x | Half-life: 3d)</text>
+<text x="228" y="327" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">ChatGPT Launch (Nov 2022)</text>
+<rect x="240" y="307" width="57.2" height="28" rx="4" fill="#059669"/>
+<text x="307.2" y="326" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669">123,453 (2x | Half-life: 2d)</text>
+<line x1="240" y1="100" x2="240" y2="355" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="45" y="382" font-family="Arial, sans-serif" font-size="11.5" fill="#6b7280">Note: Surge multiple compares peak single-day traffic against the pre-event baseline average.</text>
+</svg>
